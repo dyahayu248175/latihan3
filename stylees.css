@@ -1,0 +1,101 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.container{
+    width: 650px;
+    height: auto;
+    margin-top: 150px;
+    margin-right: auto;
+    margin-left: auto;
+    border: 1px solid rgba(0,0,0,0.1);
+    border-bottom: 5px solid blue;
+    border-radius: 10px;
+    justify-content: center;
+}
+
+.container1{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-left: 25px;
+    margin-right: 25px;
+    margin-top: 20px;
+}
+
+.anakcontainer1{
+    color: rgb(6, 190, 129);
+    border: 1px solid rgba(54, 194, 147);
+    border-radius: 8px;
+    background-color: rgb(234, 250, 224);
+    font-size: 13px;
+    padding: 3px 3px;
+}
+
+.hgi-more-vertical{
+    font-size: 22px;
+    color: rgb(109, 108, 108);
+    font-weight: bold;
+}
+
+.img{
+    justify-content: center;
+    margin-left: auto;
+    margin-right: auto;
+    width: 80px;
+    height: 76px;
+    margin-bottom: 10px;
+}
+
+.container2{
+    margin-top: 35px;
+    text-align: center;
+}
+
+.logo{
+    margin-bottom: 10px;
+}
+
+.urban{
+    display: block;
+    font-size: 20px;
+    font-weight: bold;
+    color: black;
+    margin-bottom: 5px;
+}
+
+.live{
+    font-size: 15px;
+    color: #333;
+    
+}
+
+.container4{
+    display: flex;
+    justify-content: center;
+    gap: 22px;
+    margin-top: 30px;
+    margin-bottom: 40px;
+}
+
+.kotak{
+    padding-top: 8px;
+    border: 1px dashed #ccc;
+    border-radius: 8px;
+    width: 80px;
+}
+
+.angka{
+    margin-left: 10px;
+    margin-right: 10px;
+    font-weight: 630;
+}
+
+.tulisan{
+    margin-left: 10px;
+    margin-right: 10px;
+    margin-top: 5px;
+    font-size: 13px;
+    margin-bottom: 8px;
+    color: #333;
+}
